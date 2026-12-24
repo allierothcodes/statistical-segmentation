@@ -1,0 +1,10 @@
+{
+  "raw_rows": 1067371,
+  "outside_windows": 81717,
+  "non_uk": 83063,
+  "invalid_or_nonpurchase": 16051,
+  "missing_customer": 243007,
+  "retained_rows": 643533,
+  "customers_2010": 2548,
+  "customers_2011": 2460
+}

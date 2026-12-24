@@ -1,0 +1,12 @@
+{
+  "reference_method": "kmeans",
+  "reference_k": 2,
+  "train_n": 1911,
+  "test_n": 637,
+  "temporal_n": 2460,
+  "reps": 20,
+  "seed": 42,
+  "refit_2011_ari": 0.9837148575527048,
+  "common_customers": 1366,
+  "common_customer_ari": 0.13108852742119867
+}

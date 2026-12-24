@@ -1,0 +1,8 @@
+{
+  "source_accounting": "pass",
+  "cohort_counts": "pass",
+  "reference_silhouette_direct": 0.385723533828227,
+  "external_brier_auc_checks": 8,
+  "stability_group_medians": 30,
+  "raw_customer_spot_checks": 24
+}

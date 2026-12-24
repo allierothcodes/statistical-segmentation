@@ -1,0 +1,16 @@
+k,method_a,method_b,ari
+2,kmeans,gmm_diag,0.6736041676809625
+2,kmeans,gmm_full,0.41112637197451035
+2,gmm_diag,gmm_full,0.6229440627877434
+3,kmeans,gmm_diag,0.5189979585199279
+3,kmeans,gmm_full,0.438488372523209
+3,gmm_diag,gmm_full,0.7736491523582123
+4,kmeans,gmm_diag,0.4081934679944295
+4,kmeans,gmm_full,0.36222044759998423
+4,gmm_diag,gmm_full,0.8808190850686686
+5,kmeans,gmm_diag,0.36084497576938473
+5,kmeans,gmm_full,0.29343032295665805
+5,gmm_diag,gmm_full,0.6678479574953889
+6,kmeans,gmm_diag,0.3259603505570026
+6,kmeans,gmm_full,0.30444516076649925
+6,gmm_diag,gmm_full,0.9120478360964909
