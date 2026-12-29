@@ -28,7 +28,7 @@ In the 1,094-customer 2011 cohort not present in the 2010 baseline, continuous-f
 
 ## Reproduce
 
-Python 3.11–3.12; no credentials or paid services. Source archive download is approximately 44 MB; parsing takes time.
+Python 3.11–3.12 recommended; the full experiment was also independently reproduced on macOS with Python 3.13.7 on December 29, 2026. No credentials or paid services. Source archive download is approximately 44 MB; parsing takes time.
 
 ```bash
 python -m venv .venv
@@ -40,7 +40,7 @@ python scripts/verify.py --source --results reproduced
 python scripts/plot_results.py --results reproduced
 ```
 
-Compare generated CSVs and metadata against the committed `results/` folder; allow minor numerical differences across systems. Source checks require the downloaded workbook. To regenerate from already prepared local data, omit `--prepare`. Open the notebook with `jupyter lab notebooks/research.ipynb` from repository root; it reads committed results and gives reproduction commands.
+Compare generated CSVs and metadata against the committed `results/` folder; allow minor numerical differences across systems. The macOS reproduction passed all five tests, source checksum verification, all 24 raw-customer spot checks, eight Brier/AUC metric comparisons, 30 stability-group median checks, chart generation and notebook execution. The key reported results matched the reference to displayed precision. Source checks require the downloaded workbook. To regenerate from already prepared local data, omit `--prepare`. Open the notebook with `jupyter lab notebooks/research.ipynb` from repository root; it reads committed results and gives reproduction commands.
 
 ## Structure
 
@@ -57,6 +57,12 @@ Compare generated CSVs and metadata against the committed `results/` folder; all
 
 ## Data attribution and scope
 
-Chen, D. (2012). *Online Retail II* [Dataset]. UCI Machine Learning Repository. [DOI](https://doi.org/10.24432/C5CG6D). CC BY 4.0. Analysis outputs are adaptations of the data under that license. The original archive and customer-ID-level aggregates are not committed. Analyses use only observed positive UK purchases from historical windows; they do not measure net revenue, causal marketing impact or population-wide retention. See design notes for exclusions and licensing.
+Chen, D. (2012). *Online Retail II* [Dataset]. UCI Machine Learning Repository. [DOI](https://doi.org/10.24432/C5CG6D). CC BY 4.0. The data-derived results in `results/` are provided under that license (see [LICENSE-DATA.md](LICENSE-DATA.md)); the analysis filters, aggregates and models the source data. The original archive and customer-ID-level feature tables are not committed. The prediction evidence contains 1,731 evaluation rows with cohort, observed repeat outcome, segment and model probabilities, but no customer IDs or original transaction/feature rows. Analyses use only observed positive UK purchases from historical windows; they do not measure net revenue, causal marketing impact or population-wide retention. See design notes for exclusions and licensing.
 
-AI assisted research design, coding, documentation and verification; the portfolio owner must review and independently reproduce the work before public publication. No employer data or proprietary logic was used.
+## Copyright & usage
+
+Copyright © 2026 Allie Roth. All rights reserved in original material to the extent those rights are held.
+
+This repository is prepared for professional portfolio and technical evaluation purposes. AI assisted research design, coding, documentation and verification. No employer data or proprietary logic was used. No open-source software license is granted. Except as permitted by applicable law, GitHub's Terms of Service, or applicable third-party licenses, reproduction, redistribution, modification and commercial use of the original software and documentation require prior written permission.
+
+This notice does not restrict the rights granted under CC BY 4.0 to the underlying UCI data or the data-derived results expressly covered by [LICENSE-DATA.md](LICENSE-DATA.md). Third-party dependencies remain under their respective licenses and terms. No exclusive rights are claimed in third-party or AI-generated material.
